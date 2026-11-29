@@ -11,7 +11,7 @@
       "label": "Hugging Face · deepseek-ai/DeepSeek-R1",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:meta-llama/Meta-Llama-3-8B",
@@ -25,7 +25,7 @@
       "label": "Hugging Face · meta-llama/Meta-Llama-3-8B",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:meta-llama/Llama-3.1-8B-Instruct",
@@ -39,7 +39,7 @@
       "label": "Hugging Face · meta-llama/Llama-3.1-8B-Instruct",
       "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:deepseek-ai/DeepSeek-V4-Pro",
@@ -53,7 +53,7 @@
       "label": "Hugging Face · deepseek-ai/DeepSeek-V4-Pro",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:openai/gpt-oss-120b",
@@ -67,7 +67,7 @@
       "label": "Hugging Face · openai/gpt-oss-120b",
       "url": "https://huggingface.co/openai/gpt-oss-120b"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:bigscience/bloom",
@@ -81,7 +81,7 @@
       "label": "Hugging Face · bigscience/bloom",
       "url": "https://huggingface.co/bigscience/bloom"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:zai-org/GLM-5.2",
@@ -95,7 +95,7 @@
       "label": "Hugging Face · zai-org/GLM-5.2",
       "url": "https://huggingface.co/zai-org/GLM-5.2"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:openai/gpt-oss-20b",
@@ -109,7 +109,7 @@
       "label": "Hugging Face · openai/gpt-oss-20b",
       "url": "https://huggingface.co/openai/gpt-oss-20b"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:meta-llama/Meta-Llama-3-8B-Instruct",
@@ -123,7 +123,7 @@
       "label": "Hugging Face · meta-llama/Meta-Llama-3-8B-Instruct",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
   },
   {
     "id": "signal:huggingface:xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
@@ -137,7 +137,273 @@
       "label": "Hugging Face · xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
       "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic"
     },
-    "signalDate": "2026-11-22"
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685191",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://github.com/ccygod/evolving-profile"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685165",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "Human tutors beat AI at difficult maths teaching",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685152",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "Beyond the AI Black Box (AnjouRan)",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685113",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685061",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50685061"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685047",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "FLEY AI Web Version",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://fleyaiweb.netlify.app/"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50685014",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50684898",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "Learning Smalltalk with AI after reading a 1981 paper",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50684711",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "What Puri reveals about safer urban water systems in India",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://www.weforum.org/stories/food-water-and-clean-air/what-puri-reveals-about-safer-urban-water-systems-in-india"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:hn:50684534",
+    "origin": "dynamic",
+    "category": "社区发现",
+    "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
+    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
+    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
+    "source": {
+      "label": "Hacker News",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
+    },
+    "signalDate": "2026-11-29"
+  },
+  {
+    "id": "signal:github:thebodytheory01-commits/final-round-ai-desktop",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "thebodytheory01-commits/final-round-ai-desktop",
+    "summary": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · thebodytheory01-commits/final-round-ai-desktop",
+      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop"
+    },
+    "signalDate": "2026-11-26"
+  },
+  {
+    "id": "signal:github:Birubhai1964/interview-copilot",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "Birubhai1964/interview-copilot",
+    "summary": "Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · Birubhai1964/interview-copilot",
+      "url": "https://github.com/Birubhai1964/interview-copilot"
+    },
+    "signalDate": "2026-11-26"
+  },
+  {
+    "id": "signal:github:SenpaiSpide664/ai-visual-prompt-cookbook",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "SenpaiSpide664/ai-visual-prompt-cookbook",
+    "summary": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · SenpaiSpide664/ai-visual-prompt-cookbook",
+      "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook"
+    },
+    "signalDate": "2026-11-26"
+  },
+  {
+    "id": "signal:github:blanka-alt/-ai-thesis-writing-platform",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "blanka-alt/-ai-thesis-writing-platform",
+    "summary": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · blanka-alt/-ai-thesis-writing-platform",
+      "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform"
+    },
+    "signalDate": "2026-11-25"
+  },
+  {
+    "id": "signal:github:visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide",
+    "summary": "最近虚拟卡行业数据审计曝光 11 月单月就有 23 次条款与福利变动，不少玩家刚充完钱就发现卡段受限或规则变脸——聊聊老玩家挑稳定 VCC 平台的实战经验。",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide",
+      "url": "https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide"
+    },
+    "signalDate": "2026-11-23"
+  },
+  {
+    "id": "signal:github:kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
+    "summary": "从 John Deere 收购农业智能体 Orchard AI 到各类垂直 AI SaaS 涌现，越来越多独立开发者在打磨海外产品——聊聊上线前把测试卡、API 账单和数字钱包一次性理顺的实操方法。 Markdown",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
+      "url": "https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-"
+    },
+    "signalDate": "2026-11-23"
+  },
+  {
+    "id": "signal:github:tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
+    "summary": "11 月 23 日 OpenAI 正式开放新一轮科研人员资助申请（再发 5 万个名额），高校实验室和硕博团队用海外工具的频率越来越高——聊聊课题组在订软件、买算力、做报销对账时最实用的用卡门道。 Markdown",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
+      "url": "https://github.com/tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide"
+    },
+    "signalDate": "2026-11-23"
+  },
+  {
+    "id": "signal:github:remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
+    "summary": "Practical guide for Apple ecosystem users on turning USDT into a US-issued virtual card inside Apple Wallet for smooth Face ID checkouts across iOS AI apps, App Store purchases, and Safari.",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
+      "url": "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout"
+    },
+    "signalDate": "2026-11-23"
+  },
+  {
+    "id": "signal:github:keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
+    "summary": "11 月 22 日 OpenAI 刚发布 Perplexity 模型评估框架，端侧边缘小模型也在密集刷屏——开发者在跑多账号模型评测、拉取海外接口时，最容易踩的“多号同卡关联”雷区该怎么避？",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
+      "url": "https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide"
+    },
+    "signalDate": "2026-11-23"
   },
   {
     "id": "signal:hn:50596281",
@@ -276,6 +542,20 @@
     "source": {
       "label": "Hacker News",
       "url": "https://apnews.com/article/immigration-arrest-seattle-airport-ice-4748ddb6161c28853d763e835aeb31f1"
+    },
+    "signalDate": "2026-11-22"
+  },
+  {
+    "id": "signal:github:7wdn/7paws",
+    "origin": "dynamic",
+    "category": "开源项目",
+    "title": "7wdn/7paws",
+    "summary": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
+    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
+    "source": {
+      "label": "GitHub · 7wdn/7paws",
+      "url": "https://github.com/7wdn/7paws"
     },
     "signalDate": "2026-11-22"
   },
@@ -3484,313 +3764,5 @@
       "url": "https://github.com/ara-mkr/Wonder-Pill"
     },
     "signalDate": "2026-08-31"
-  },
-  {
-    "id": "signal:hn:49495398",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "I ran out of AI tokens in one app while holding unused tokens in another",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49495398"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49495324",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "Ask HN: Hard Mode for LLMs",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49495324"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49495307",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "China's AI Revolution and the Ideology of Xi Jinping",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://kevinrudd.com/media/anu-centre-for-china-in-the-world-annual-lecture-2026"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49495208",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "Best AI Quiz Generator?",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://quizroom.ai"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49495130",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "Popular code generator for TanStack Query hit by supply chain worm",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://www.aikido.dev/blog/popular-code-generator-for-tanstack-query-hit-by-supply-chain-worm"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49495009",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "Meta Project OT plan to replace employees with AI agents",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://www.thestreet.com/technology/mark-zuckerberg-shocking-message-meta-employee-layoffs-artificial-intelligence"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49494889",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "Hy4 Preview",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://hy.tencent.ai/research/hy4-preview"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49494853",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "China is fueling America's data center rage",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://www.axios.com/2026/08/28/china-ai-data-center-backlash-bots"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49494801",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "I feel like AI start being a reflect of the CEO behind it (his political)",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://baseline-rouge-mu.vercel.app/"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:hn:49494740",
-    "origin": "dynamic",
-    "category": "社区发现",
-    "title": "Anthropic was illegally blacklisted by the Trump administration, court rules",
-    "summary": "这是一条近期围绕 AI、工具或数字生活展开的社区讨论。",
-    "whyInteresting": "真实讨论往往能暴露产品背后的需求、争议和意外用法。",
-    "remixIdea": "先看它在解决什么问题，再想想是否能迁移到自己的工作或项目。",
-    "source": {
-      "label": "Hacker News",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/985947/anthropic-supply-chain-risk-lawsuit-judge-ruling"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:github:AbuZar-Ansarii/Needle",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "AbuZar-Ansarii/Needle",
-    "summary": "This 14 MB Agentic LLM(Cactus Needle 2) can control your phone completely.",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · AbuZar-Ansarii/Needle",
-      "url": "https://github.com/AbuZar-Ansarii/Needle"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:github:justadityaraj/shim-mcp",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "justadityaraj/shim-mcp",
-    "summary": "WordPress MCP server plugin, live on WordPress.org. Connect Claude Code, Cursor, or any MCP client to WordPress over stdio (WP-CLI) or HTTP. 56 abilities, self-contained, no cloud.",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · justadityaraj/shim-mcp",
-      "url": "https://github.com/justadityaraj/shim-mcp"
-    },
-    "signalDate": "2026-08-30"
-  },
-  {
-    "id": "signal:github:meharabPigeon/remove-windows-ai",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "meharabPigeon/remove-windows-ai",
-    "summary": "'remove windows ai script' — A GUI front-end concept for the viral remove-windows-ai approach: strip Copilot, Recall and AI bloat from Windows 11 with toggles and a revert net. Free, open community project for Windows.",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · meharabPigeon/remove-windows-ai",
-      "url": "https://github.com/meharabPigeon/remove-windows-ai"
-    },
-    "signalDate": "2026-08-28"
-  },
-  {
-    "id": "signal:github:wimar393/windows-ai-privacy-toolkit",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "wimar393/windows-ai-privacy-toolkit",
-    "summary": "'disable windows ai features' — A privacy-first companion that inventories AI features on your PC and turns off the ones you name. Free, open community project for Windows.",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · wimar393/windows-ai-privacy-toolkit",
-      "url": "https://github.com/wimar393/windows-ai-privacy-toolkit"
-    },
-    "signalDate": "2026-08-28"
-  },
-  {
-    "id": "signal:github:hkqr/my-free-code",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "hkqr/my-free-code",
-    "summary": "Open-source multi-provider AI gateway for Claude Code and other coding agents, with model routing, streaming, tools, reasoning, fallbacks, and local model support",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · hkqr/my-free-code",
-      "url": "https://github.com/hkqr/my-free-code"
-    },
-    "signalDate": "2026-08-27"
-  },
-  {
-    "id": "signal:github:damejan80/tokentab",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "damejan80/tokentab",
-    "summary": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day.",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · damejan80/tokentab",
-      "url": "https://github.com/damejan80/tokentab"
-    },
-    "signalDate": "2026-08-27"
-  },
-  {
-    "id": "signal:github:Vincent-Xi08/IntentRoute-AI",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "Vincent-Xi08/IntentRoute-AI",
-    "summary": "Open-source AI-assisted per-application routing for Windows with OpenAI/Ollama drafts and a sing-box TUN data plane.",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · Vincent-Xi08/IntentRoute-AI",
-      "url": "https://github.com/Vincent-Xi08/IntentRoute-AI"
-    },
-    "signalDate": "2026-08-26"
-  },
-  {
-    "id": "signal:github:Merit-Systems/OpenInstinct",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "Merit-Systems/OpenInstinct",
-    "summary": "iMessage personal assistant + password vault",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · Merit-Systems/OpenInstinct",
-      "url": "https://github.com/Merit-Systems/OpenInstinct"
-    },
-    "signalDate": "2026-08-25"
-  },
-  {
-    "id": "signal:github:princechhimpachhimpasaab-lang/omega-epsilon-problem-forge",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "princechhimpachhimpasaab-lang/omega-epsilon-problem-forge",
-    "summary": "Olympiad Problem Generator 2026: Create Infinite Spanish Math Olympiad-Style Challenges",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · princechhimpachhimpasaab-lang/omega-epsilon-problem-forge",
-      "url": "https://github.com/princechhimpachhimpasaab-lang/omega-epsilon-problem-forge"
-    },
-    "signalDate": "2026-08-25"
-  },
-  {
-    "id": "signal:github:rq0066622-lang/Neuro-Sprint",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "rq0066622-lang/Neuro-Sprint",
-    "summary": "2026 Mind Flex Pro: Brain Training & Cognitive Enhancement Suite",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · rq0066622-lang/Neuro-Sprint",
-      "url": "https://github.com/rq0066622-lang/Neuro-Sprint"
-    },
-    "signalDate": "2026-08-25"
-  },
-  {
-    "id": "signal:github:mustafaeeeuu-cell/NutriVerse-Coach",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "mustafaeeeuu-cell/NutriVerse-Coach",
-    "summary": "NourishAI 2026 Fitness Coach: Healthy Meal Planner, Tasty Recipes & Community Hub",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · mustafaeeeuu-cell/NutriVerse-Coach",
-      "url": "https://github.com/mustafaeeeuu-cell/NutriVerse-Coach"
-    },
-    "signalDate": "2026-08-25"
-  },
-  {
-    "id": "signal:github:genoskietv/AdalFlow-Optimizer",
-    "origin": "dynamic",
-    "category": "开源项目",
-    "title": "genoskietv/AdalFlow-Optimizer",
-    "summary": "Build & Auto-Optimize LLM Apps in 2026: The Ultimate AdalFlow Guide",
-    "whyInteresting": "它正在获得开发者关注，可能藏着值得借鉴的新功能或工作方式。",
-    "remixIdea": "看看它解决的核心问题，想想能否和自己的日报、笔记或自动化组合。",
-    "source": {
-      "label": "GitHub · genoskietv/AdalFlow-Optimizer",
-      "url": "https://github.com/genoskietv/AdalFlow-Optimizer"
-    },
-    "signalDate": "2026-08-25"
   }
 ]
