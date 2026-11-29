@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:immich",
-      "date": "2026-08-30"
-    },
-    {
       "id": "evergreen:grist",
       "date": "2026-08-31"
     },
@@ -363,6 +359,10 @@
     {
       "id": "evergreen:joplin",
       "date": "2026-11-28"
+    },
+    {
+      "id": "evergreen:librivox",
+      "date": "2026-11-29"
     }
   ]
 }
