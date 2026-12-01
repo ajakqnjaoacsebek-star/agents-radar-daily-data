@@ -1087,11 +1087,11 @@
       "stars": 2
     },
     {
-      "candidateId": "prompt-regression",
+      "candidateId": "student-ai-portfolio",
       "date": "2026-12-02",
       "tags": [
-        "learning",
-        "practical"
+        "practical",
+        "learning"
       ],
       "crossDomain": false,
       "largeCommercial": false,
