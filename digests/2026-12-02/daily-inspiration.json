@@ -1,17 +1,18 @@
 {
   "version": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T16:10:52.415Z",
-  "candidateId": "evergreen:dify",
+  "generatedAt": "2026-12-01T21:44:16.591Z",
+  "candidateId": "evergreen:syncthing",
   "origin": "evergreen",
-  "category": "AI 项目",
-  "title": "Dify：把 AI 想法搭成可以使用的应用",
-  "summary": "Dify 是开源 LLM 应用平台，提供工作流、知识库、模型接入和应用发布。",
-  "whyInteresting": "一个 AI 点子可以先用可视化流程验证，不必从完整后端开始。",
-  "remixIdea": "把私人资料问答、日报筛选或表单助手做成只服务一个具体场景的小应用。",
+  "category": "个人数据",
+  "title": "Syncthing：让文件夹在设备间自己同步",
+  "summary": "Syncthing 是点对点文件同步工具，数据可直接在自己的设备之间传输。",
+  "whyInteresting": "它提供了一种不把所有文件交给中心网盘的同步思路。",
+  "remixIdea": "可以同步笔记附件、扫描件或项目素材，同时保留本地文件夹的使用习惯。",
   "source": {
-    "label": "Dify",
-    "url": "https://dify.ai/"
+    "label": "Syncthing",
+    "url": "https://syncthing.net/"
   },
+  "caution": "同步不是备份，误删的文件也可能同步删除。",
   "generatedBy": "fallback"
 }
