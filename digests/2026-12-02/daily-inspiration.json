@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T16:10:52.415Z",
+  "candidateId": "evergreen:dify",
+  "origin": "evergreen",
+  "category": "AI 项目",
+  "title": "Dify：把 AI 想法搭成可以使用的应用",
+  "summary": "Dify 是开源 LLM 应用平台，提供工作流、知识库、模型接入和应用发布。",
+  "whyInteresting": "一个 AI 点子可以先用可视化流程验证，不必从完整后端开始。",
+  "remixIdea": "把私人资料问答、日报筛选或表单助手做成只服务一个具体场景的小应用。",
+  "source": {
+    "label": "Dify",
+    "url": "https://dify.ai/"
+  },
+  "generatedBy": "fallback"
+}
