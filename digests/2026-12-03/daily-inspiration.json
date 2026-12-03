@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T02:50:40.548Z",
+  "candidateId": "evergreen:miniflux",
+  "origin": "evergreen",
+  "category": "信息获取",
+  "title": "Miniflux：极简的自托管 RSS 阅读器",
+  "summary": "Miniflux 用很轻的界面集中阅读 RSS 内容，并提供 API 与过滤规则。",
+  "whyInteresting": "它适合只想看正文、不想被信息流界面继续拖走的人。",
+  "remixIdea": "把标星文章作为日报候选，形成自己的人为筛选加自动整理流程。",
+  "source": {
+    "label": "Miniflux",
+    "url": "https://miniflux.app/"
+  },
+  "generatedBy": "fallback"
+}
