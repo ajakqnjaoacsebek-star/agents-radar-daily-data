@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:home-assistant",
-      "date": "2026-09-04"
-    },
-    {
       "id": "evergreen:syncthing",
       "date": "2026-09-05"
     },
@@ -359,6 +355,10 @@
     {
       "id": "evergreen:miniflux",
       "date": "2026-12-03"
+    },
+    {
+      "id": "evergreen:audacity",
+      "date": "2026-12-04"
     }
   ]
 }
