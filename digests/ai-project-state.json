@@ -1118,6 +1118,17 @@
       "crossDomain": true,
       "largeCommercial": false,
       "stars": 3
+    },
+    {
+      "candidateId": "vertical-chatbot-demo",
+      "date": "2026-12-05",
+      "tags": [
+        "commercial",
+        "practical"
+      ],
+      "crossDomain": false,
+      "largeCommercial": false,
+      "stars": 3
     }
   ]
 }
