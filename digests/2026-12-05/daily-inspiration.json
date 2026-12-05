@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:55:33.682Z",
+  "candidateId": "evergreen:affine",
+  "origin": "evergreen",
+  "category": "开源项目",
+  "title": "AFFiNE：文档、白板和数据库放在同一空间",
+  "summary": "AFFiNE 是本地优先的开源工作空间，组合文档、画布和数据库视图。",
+  "whyInteresting": "一个想法可以在文字、卡片和自由画布之间切换。",
+  "remixIdea": "把项目从随手脑图逐渐变成任务与资料库，而不用重新搬家。",
+  "source": {
+    "label": "AFFiNE",
+    "url": "https://affine.pro/"
+  },
+  "generatedBy": "fallback"
+}
