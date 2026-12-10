@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:31:39.601Z",
+  "candidateId": "evergreen:langflow",
+  "origin": "evergreen",
+  "category": "AI 项目",
+  "title": "Langflow：可视化试验 AI 应用组件",
+  "summary": "Langflow 用图形界面组合模型、提示、数据和工具，并可作为应用后端。",
+  "whyInteresting": "它适合快速比较不同组合，而不是一开始就锁死技术路线。",
+  "remixIdea": "把同一份资料分别交给两种处理流程，观察哪种摘要更符合自己的口味。",
+  "source": {
+    "label": "Langflow",
+    "url": "https://www.langflow.org/"
+  },
+  "generatedBy": "fallback"
+}
