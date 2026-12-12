@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:scrcpy",
-      "date": "2026-09-12"
-    },
-    {
       "id": "evergreen:calibre",
       "date": "2026-09-13"
     },
@@ -359,6 +355,10 @@
     {
       "id": "evergreen:forgejo",
       "date": "2026-12-11"
+    },
+    {
+      "id": "evergreen:khoj",
+      "date": "2026-12-12"
     }
   ]
 }
