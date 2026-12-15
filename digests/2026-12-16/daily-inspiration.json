@@ -1,18 +1,17 @@
 {
   "version": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T19:35:56.077Z",
-  "candidateId": "evergreen:ventoy",
+  "generatedAt": "2026-12-15T23:35:19.803Z",
+  "candidateId": "evergreen:libreoffice",
   "origin": "evergreen",
   "category": "实用工具",
-  "title": "Ventoy：一个 U 盘放多个系统安装镜像",
-  "summary": "Ventoy 能让启动 U 盘直接放入多个 ISO 文件并从菜单选择启动。",
-  "whyInteresting": "重装或维修电脑时，不必为每个系统反复格式化 U 盘。",
-  "remixIdea": "可以准备一个带系统镜像、诊断工具和说明文档的应急 U 盘。",
+  "title": "LibreOffice：可以离线使用的开源办公套件",
+  "summary": "你可以免费、离线地打开和编辑常见文档、表格与演示文件，不必一直依赖订阅软件。",
+  "whyInteresting": "它适合旧电脑、临时设备或网络不稳定的场景，也能给你的自动化脚本提供可处理的办公文件。",
+  "remixIdea": "拿一份不敏感的 Word 或 Excel 文件试着打开、修改并重新导出，检查格式是否满足你。",
   "source": {
-    "label": "Ventoy",
-    "url": "https://www.ventoy.net/"
+    "label": "LibreOffice",
+    "url": "https://www.libreoffice.org/"
   },
-  "caution": "制作启动盘前要确认目标 U 盘，避免覆盖重要文件。",
   "generatedBy": "fallback"
 }
