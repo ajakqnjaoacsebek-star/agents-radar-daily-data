@@ -1228,15 +1228,15 @@
       "stars": 2
     },
     {
-      "candidateId": "eval-dataset-maker",
+      "candidateId": "desktop-ai-companion-lab",
       "date": "2026-12-16",
       "tags": [
-        "learning",
-        "practical"
+        "imagination",
+        "learning"
       ],
-      "crossDomain": false,
+      "crossDomain": true,
       "largeCommercial": false,
-      "stars": 2
+      "stars": 4
     }
   ]
 }
