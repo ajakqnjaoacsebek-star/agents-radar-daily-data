@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:have-i-been-pwned",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "evergreen:radiooooo",
-      "date": "2026-09-16"
-    },
-    {
       "id": "evergreen:healthchecks",
       "date": "2026-09-17"
     },
@@ -359,6 +351,10 @@
     {
       "id": "evergreen:bitwarden",
       "date": "2026-12-14"
+    },
+    {
+      "id": "evergreen:ventoy",
+      "date": "2026-12-16"
     }
   ]
 }
