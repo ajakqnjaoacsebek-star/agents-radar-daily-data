@@ -1237,6 +1237,17 @@
       "crossDomain": true,
       "largeCommercial": false,
       "stars": 4
+    },
+    {
+      "candidateId": "eval-dataset-maker",
+      "date": "2026-12-17",
+      "tags": [
+        "learning",
+        "practical"
+      ],
+      "crossDomain": false,
+      "largeCommercial": false,
+      "stars": 2
     }
   ]
 }
