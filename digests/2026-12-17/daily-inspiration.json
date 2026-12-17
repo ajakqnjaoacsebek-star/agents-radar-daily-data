@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:59:14.609Z",
+  "candidateId": "evergreen:open-library",
+  "origin": "evergreen",
+  "category": "数字发现",
+  "title": "Open Library：目标是为每一本书建立一个页面",
+  "summary": "Open Library 是 Internet Archive 的开放图书目录与借阅项目。",
+  "whyInteresting": "它不仅是找书网站，也是一个由社区维护的全球书目数据库。",
+  "remixIdea": "通过作者和主题链接随意漫游，比只看畅销榜更容易撞见陌生领域。",
+  "source": {
+    "label": "Open Library",
+    "url": "https://openlibrary.org/"
+  },
+  "generatedBy": "fallback"
+}
