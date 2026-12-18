@@ -1248,6 +1248,18 @@
       "crossDomain": false,
       "largeCommercial": false,
       "stars": 2
+    },
+    {
+      "candidateId": "klinko-idea-validator",
+      "date": "2026-12-18",
+      "tags": [
+        "practical",
+        "learning",
+        "commercial"
+      ],
+      "crossDomain": false,
+      "largeCommercial": false,
+      "stars": 2
     }
   ]
 }
