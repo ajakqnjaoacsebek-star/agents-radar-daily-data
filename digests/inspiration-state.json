@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:librivox",
-      "date": "2026-09-18"
-    },
-    {
       "id": "evergreen:forgejo",
       "date": "2026-09-19"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:open-library",
       "date": "2026-12-17"
+    },
+    {
+      "id": "evergreen:internet-archive",
+      "date": "2026-12-18"
     }
   ]
 }
