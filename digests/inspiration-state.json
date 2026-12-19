@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:forgejo",
-      "date": "2026-09-19"
-    },
-    {
       "id": "evergreen:duplicati",
       "date": "2026-09-20"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:internet-archive",
       "date": "2026-12-18"
+    },
+    {
+      "id": "evergreen:immich",
+      "date": "2026-12-19"
     }
   ]
 }
