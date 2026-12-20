@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:duplicati",
-      "date": "2026-09-20"
-    },
-    {
       "id": "evergreen:changedetection",
       "date": "2026-09-21"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:immich",
       "date": "2026-12-19"
+    },
+    {
+      "id": "evergreen:firecrawl",
+      "date": "2026-12-20"
     }
   ]
 }
