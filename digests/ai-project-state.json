@@ -1296,6 +1296,17 @@
       "crossDomain": false,
       "largeCommercial": false,
       "stars": 3
+    },
+    {
+      "candidateId": "industry-digest-service",
+      "date": "2026-12-22",
+      "tags": [
+        "commercial",
+        "practical"
+      ],
+      "crossDomain": false,
+      "largeCommercial": false,
+      "stars": 3
     }
   ]
 }
