@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:lm-studio",
-      "date": "2026-09-22"
-    },
-    {
       "id": "evergreen:godot",
       "date": "2026-09-23"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:have-i-been-pwned",
       "date": "2026-12-21"
+    },
+    {
+      "id": "evergreen:handbrake",
+      "date": "2026-12-22"
     }
   ]
 }
