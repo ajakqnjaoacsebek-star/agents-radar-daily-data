@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:08:14.187Z",
+  "candidateId": "evergreen:budibase",
+  "origin": "evergreen",
+  "category": "项目组合",
+  "title": "Budibase：把表单、数据和审批拼成内部应用",
+  "summary": "Budibase 是开源低代码平台，面向表单、数据管理和工作流应用。",
+  "whyInteresting": "一个真实流程通常需要的不只是表格，还需要状态和动作。",
+  "remixIdea": "可以做一个项目候选审核台：收集、查看来源、决定做或暂缓。",
+  "source": {
+    "label": "Budibase",
+    "url": "https://budibase.com/"
+  },
+  "generatedBy": "fallback"
+}

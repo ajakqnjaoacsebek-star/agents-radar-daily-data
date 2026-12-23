@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:godot",
-      "date": "2026-09-23"
-    },
-    {
       "id": "evergreen:libreoffice",
       "date": "2026-09-24"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:handbrake",
       "date": "2026-12-22"
+    },
+    {
+      "id": "evergreen:budibase",
+      "date": "2026-12-23"
     }
   ]
 }
