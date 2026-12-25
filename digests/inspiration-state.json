@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:anythingllm",
-      "date": "2026-09-25"
-    },
-    {
       "id": "evergreen:node-red",
       "date": "2026-09-26"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:music-assistant",
       "date": "2026-12-24"
+    },
+    {
+      "id": "evergreen:whisper",
+      "date": "2026-12-25"
     }
   ]
 }
