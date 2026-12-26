@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T06:01:13.956Z",
+  "candidateId": "evergreen:open-webui",
+  "origin": "evergreen",
+  "category": "项目组合",
+  "title": "Open WebUI：给本地模型加一个聊天入口",
+  "summary": "Open WebUI 是可自托管的 AI 界面，可连接 Ollama 与多种兼容接口。",
+  "whyInteresting": "模型、知识和用户界面可以被拆开选择，不必绑定在一个产品里。",
+  "remixIdea": "把家庭常用说明书加入知识库，做一个局域网里的家用问答入口。",
+  "source": {
+    "label": "Open WebUI",
+    "url": "https://openwebui.com/"
+  },
+  "caution": "开放到公网前必须设置认证并限制敏感资料访问。",
+  "generatedBy": "fallback"
+}

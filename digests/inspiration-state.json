@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:node-red",
-      "date": "2026-09-26"
-    },
-    {
       "id": "evergreen:crawl4ai",
       "date": "2026-09-27"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:whisper",
       "date": "2026-12-25"
+    },
+    {
+      "id": "evergreen:open-webui",
+      "date": "2026-12-26"
     }
   ]
 }
