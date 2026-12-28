@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:khoj",
-      "date": "2026-09-28"
-    },
-    {
       "id": "evergreen:blender",
       "date": "2026-09-29"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:librechat",
       "date": "2026-12-27"
+    },
+    {
+      "id": "evergreen:kdenlive",
+      "date": "2026-12-28"
     }
   ]
 }

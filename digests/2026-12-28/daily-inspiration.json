@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T06:46:56.720Z",
+  "candidateId": "evergreen:kdenlive",
+  "origin": "evergreen",
+  "category": "实用工具",
+  "title": "Kdenlive：跨平台的开源视频剪辑器",
+  "summary": "Kdenlive 提供多轨剪辑、字幕、代理素材和丰富格式支持。",
+  "whyInteresting": "学习基础视频表达不必先购买专业订阅。",
+  "remixIdea": "把一次项目过程剪成一分钟复盘，比写长文更容易回看。",
+  "source": {
+    "label": "Kdenlive",
+    "url": "https://kdenlive.org/"
+  },
+  "generatedBy": "fallback"
+}
