@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:mapcrunch",
-      "date": "2026-10-01"
-    },
-    {
       "id": "evergreen:gitea",
       "date": "2026-10-02"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:linkwarden",
       "date": "2026-12-30"
+    },
+    {
+      "id": "evergreen:zotero",
+      "date": "2026-12-31"
     }
   ]
 }
