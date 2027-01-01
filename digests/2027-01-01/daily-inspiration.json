@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:02:41.880Z",
+  "candidateId": "evergreen:earth-nullschool",
+  "origin": "evergreen",
+  "category": "数字发现",
+  "title": "earth.nullschool：把全球风和天气画成流动地图",
+  "summary": "earth.nullschool 用交互式地球展示风、温度、海流和空气污染等数据。",
+  "whyInteresting": "天气从几个数字变成了能直观看到的全球运动。",
+  "remixIdea": "遇到台风、寒潮或沙尘时打开它，观察现象如何跨地区移动。",
+  "source": {
+    "label": "earth.nullschool",
+    "url": "https://earth.nullschool.net/"
+  },
+  "caution": "它适合探索数据，不替代当地官方预警。",
+  "generatedBy": "fallback"
+}

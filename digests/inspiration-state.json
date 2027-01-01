@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "id": "evergreen:gitea",
-      "date": "2026-10-02"
-    },
-    {
       "id": "evergreen:linkwarden",
       "date": "2026-10-03"
     },
@@ -355,6 +351,10 @@
     {
       "id": "evergreen:zotero",
       "date": "2026-12-31"
+    },
+    {
+      "id": "evergreen:earth-nullschool",
+      "date": "2027-01-01"
     }
   ]
 }
