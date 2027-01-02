@@ -1417,6 +1417,17 @@
       "crossDomain": false,
       "largeCommercial": false,
       "stars": 2
+    },
+    {
+      "candidateId": "arduino-voice-control",
+      "date": "2027-01-02",
+      "tags": [
+        "learning",
+        "imagination"
+      ],
+      "crossDomain": true,
+      "largeCommercial": false,
+      "stars": 3
     }
   ]
 }
